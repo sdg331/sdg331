@@ -1,112 +1,92 @@
-<div align="center">
+![Jiyeon Kim · AI Development & Product Design](./assets/cover.jpg)
 
-<img src="./assets/profile-hero-ai-product.jpg" width="100%" alt="Jiyeon Kim · AI Developer & Product Planner" />
+안녕하세요. 동양미래대학교에서 인공지능소프트웨어를 공부하는 **김지연**입니다.
 
-<br />
+요즘은 글쓰기 연습을 돕는 **생강**을 만들고 있어요. 글을 고쳐 쓴 사람이 다음 글을 쓸 때는 AI가 묻기 전에 스스로 “내 주장에 근거가 충분한가?”를 떠올릴 수 있으면 좋겠습니다.
 
-**AI DEVELOPMENT · PRODUCT PLANNING · USER EXPERIENCE**
+<br>
 
-아이디어를 구체적인 흐름으로, 흐름을 작동하는 제품으로.
+<sub>SELECTED WORK　 /　 2026</sub>
 
-[Selected Work](#selected-work) · [Design & Product](#design--product) · [Tech](#tech) · [Awards](#awards)
+<p><a href="https://github.com/sdg331/ginger-app"><img width="24%" src="./assets/ginger.jpg" alt="생강"></a> <a href="https://github.com/DMUCarpeDM/2026CarpeDM_EXPO"><img width="24%" src="./assets/mirror.jpg" alt="미러팅"></a> <a href="https://github.com/sdg331/Teumgil"><img width="24%" src="./assets/teumgil.jpg" alt="틈길"></a> <a href="https://github.com/JOINT-Hackathon/MayDay"><img width="24%" src="./assets/mayday.jpg" alt="MayDay"></a></p>
 
-</div>
+### 01　[생강](https://github.com/sdg331/ginger-app)　·　글을 다시 쓰게 하는 질문
 
-<br />
+생강은 쓴 글을 읽고 후속 질문을 건넵니다. 질문을 따라 글을 고치면 두 글을 나란히 볼 수 있어요.
 
-## About
+비교 화면을 만들다 보니 글쓰기 실력을 비교하기 어려운 짧은 말 두 개를 넣어도 “1단계 성장했습니다”라는 문구가 떴어요. 모델은 두 번 다 확신이 낮았는데 화면만 자신만만했던 거죠. 지금은 한쪽이라도 확신이 낮으면 [판단을 보류합니다](https://github.com/sdg331/ginger-app/commit/d49e07737aacd1b9bf520a0d58ac4c150efa0bb4).
 
-안녕하세요. 동양미래대학교 인공지능소프트웨어학과에서 공부하는 **김지연**입니다.
+### 02　[4-Fit MirrorTing](https://github.com/DMUCarpeDM/2026CarpeDM_EXPO)　·　말하기 어려운 순간의 리허설
 
-AI 기능을 만드는 일과 사용자가 그 기능을 이해하고 활용하는 경험을 함께 고민합니다.  
-문제를 정의하고 사용 흐름을 설계하며, 웹·AI·하드웨어를 연결하는 프로젝트를 진행하고 있습니다.
+업무 중 실수를 했다면 상사에게 어떻게 설명할까요? 미러팅은 거울 앞에서 AI와 대화를 연습하고 답변과 목소리, 표정, 자세를 돌아보는 서비스입니다. CarpeDM에서 전시 영상의 시나리오와 화면을 기획하고, [키오스크 오류 후 체험을 재개하는 과정](https://github.com/sdg331/CarpeDM_EXPO_IDPrinter/commit/57678bf670056322c370a8d6d83e2f1ba8e6db3e)을 다듬었어요.
 
-- **AI development** — 대화형 AI, 답변 분석, 문서 검색과 근거 확인
-- **Product planning** — 사용자 문제, 서비스 흐름, MVP 범위와 검증 과제 정리
-- **Design & experience** — 화면 구조, 정보 우선순위, 피드백과 오류 상태 설계
+### 03　[틈길](https://github.com/sdg331/Teumgil)　·　전통시장에서 길이 막혔다면
 
-## Selected Work
+구로·금천구의 전통시장 9곳을 찾아보고 장보기 목록을 만드는 웹앱입니다. 시민이 통행 불편을 알린 뒤에도 [운영자의 확인과 상인 협의가 어디까지 진행됐는지](https://github.com/sdg331/Teumgil/commit/75a2037c687325f0ac3bc49bd5e96cbdff75e777) 볼 수 있도록 구현했어요.
 
-### 01 · MirrorTing
-**직장 대화를 AI와 연습하는 스마트미러 경험** · Team CarpeDM
+### 04　[MayDay](https://github.com/JOINT-Hackathon/MayDay)　·　다음번에 꺼내 보는 메모
 
-업무 대화를 역할극으로 연습하고 **응답·목소리·표정·자세**의 네 관점에서 피드백을 확인하는 전시용 프로젝트입니다. NFC·촬영·사원증·리포트 출력 키오스크와 연결되는 체험 흐름을 다룹니다.
+업무 중 실수한 경험을 다음번에 확인할 체크리스트로 바꿉니다. 연합 해커톤에서 프론트엔드를 맡아 [작성 중인 기록을 서버에 저장하는 기능](https://github.com/JOINT-Hackathon/MayDay/commit/7fd2ee7a930943c23208890d68a51914b0465504)을 연결했어요.
 
-`Conversational AI` `React` `FastAPI` `Raspberry Pi` `NFC`
+<br>
 
-[Smart Mirror →](https://github.com/DMUCarpeDM/2026CarpeDM_EXPO) · [Experience Kiosk →](https://github.com/sdg331/CarpeDM_EXPO_IDPrinter)
+<sub>BEYOND THE CODE</sub>
 
-### 02 · 생강 / Ginger
-**질문을 통해 생각을 더 깊게 만드는 사고 훈련 MVP**
+전공동아리 **CarpeDM**에서 부대표로 활동했고 다음 회장을 맡게 됐어요. **UMC 11기**에서는 디자인 챌린저로 대학생 일정 관리 서비스 **AIde**의 화면을 설계하고 있습니다.
 
-자유 답변의 특징을 분석하고 후속 질문을 제안합니다. 사용자가 답변을 고쳐 쓰며 **수정 전후를 비교하는 흐름**에 초점을 맞췄습니다. 모델의 분석은 최종 평가가 아닌 사고 확장 보조 도구로 다룹니다.
-
-`Python` `Streamlit` `scikit-learn` `Human–AI Interaction`
-
-[Project →](https://github.com/sdg331/ginger-app)
-
-### 03 · 틈길 / TEUMGIL
-**전통시장 탐색·장보기·의견 전달을 연결하는 모바일 중심 웹앱** · 길이음팀
-
-구로구·금천구의 공개 시장 정보를 탐색하고, 장보기 목록과 시민·운영자·상인의 의견 흐름을 연결합니다. **큰 글자, 분명한 다음 행동, 입력 복구와 공개 범위 안내**를 제품 설계의 주요 요소로 다룹니다.
-
-`Next.js` `TypeScript` `PostgreSQL` `Mobile UX`
-
-[Project →](https://github.com/sdg331/Teumgil) · [Design Decisions →](https://github.com/sdg331/Teumgil/blob/main/docs/design/IMPLEMENTED_SYSTEM.md)
+---
 
 <details>
-<summary><strong>More projects · 근거노트 & ReliefCheck</strong></summary>
+<summary><strong>수상 기록 · 2025–2026</strong></summary>
 
-<br />
-
-- **[근거노트](https://github.com/sdg331/evidence-note)** — 질문과 관련된 문서 근거를 찾고 쪽수·발췌·원문을 확인하는 한국어 Q&A 데모. 근거가 부족한 질문에는 답을 만들지 않는 흐름을 다룹니다.  
-  `React` `FastAPI` `SQLite` `Document Retrieval`
-
-- **[ReliefCheck](https://github.com/sdg331/CarpeDM_EswContest)** — Raspberry Pi·NFC 기반 오프라인 우선 구호물자 지급 단말 프로토타입. 지급 기준과 기록, 장치 상태를 현장에서 확인하는 팀 프로젝트입니다.  
-  `Python` `SQLite` `Raspberry Pi` `NFC`
+| 연도 | 대회 · 프로그램 | 수상 |
+| --- | --- | --- |
+| 2026 | HalfHackton · UMC × IT's TIME × MEDILUX · MayDay | **대상** |
+| 2026 | 동양미래EXPO · 미러팅 | **우수상** |
+| 2026 | 태일씨앤티 웹사이트 리뉴얼 경진대회 | **우수상(2위)** |
+| 2026 | 상반기 학생참여형 리빙랩 · 고령층 키오스크 | **우수상** |
+| 2026 | 한국실천공학회 교육장비개발대회 · 미러팅 | 동상 |
+| 2026 | SCOUT 사업단 로컬솔루션데이 · 길이음팀 틈길 | 동상 |
+| 2025 | 한국실천공학회 교육장비개발대회 | 동상 |
+| 2025 | AI로 만드는 우리 대학 이야기 공모전 · 개인 AI 글쓰기 | 동상 |
 
 </details>
 
-> 프로젝트의 구현 상태와 시연·실물·현장 검증 범위는 각 저장소에 구분해 기록했습니다. 팀 프로젝트는 팀 단위 결과물이며, 제품 소개가 개인 단독 기여를 뜻하지는 않습니다.
+<details>
+<summary><strong>리빙랩 · 창업과 특허 · 전시</strong></summary>
 
-## Design & Product
+### 지역 문제 해결
 
-**화면을 보여주는 데서 끝내지 않고, 선택의 이유까지 설명하는 작업을 지향합니다.**
+앵커사업단의 학생참여형 리빙랩에서 두 키오스크 프로젝트를 진행하고 있습니다.
 
-| Focus | 프로젝트에서 다루는 질문 |
-| :--- | :--- |
-| **Problem → Flow** | 누구의 어떤 불편을 해결하며, 사용자는 어디서 시작하는가? |
-| **Flow → Interface** | 지금 필요한 정보와 다음 행동을 어떻게 명확하게 보여줄까? |
-| **Interface → Feedback** | 입력 오류·대기·완료·결과 미확인을 어떻게 구분할까? |
-| **Prototype → Validation** | 구현한 것과 아직 검증하지 못한 것을 어떻게 나눌까? |
+- **상반기** · 고령층을 위한 AI 배리어프리 키오스크
+- **하반기** · 구로시장 상품과 점포를 찾는 맞춤형 AI 태블릿 키오스크
 
-[틈길 화면 시스템](https://github.com/sdg331/Teumgil/blob/main/docs/design/IMPLEMENTED_SYSTEM.md) · [틈길 화면별 명세](https://github.com/sdg331/Teumgil/blob/main/docs/PRODUCT_SCREENS.md) · [키오스크 체험 흐름](https://github.com/sdg331/CarpeDM_EXPO_IDPrinter)
+### 창업과 지식재산
 
-## Tech
+메가시티리그전과 미래여성경제인육성사업을 통해 아이디어를 발명으로 구체화하고 특허 출원을 준비하는 절차를 배웠습니다.
 
-| Area | 프로젝트에서 사용하는 기술 |
-| :--- | :--- |
-| **AI & Data** | Python · scikit-learn · LLM API · 문서 검색 |
-| **Web & API** | TypeScript · React · Next.js · FastAPI |
-| **Storage** | PostgreSQL · SQLite |
-| **Physical Computing** | Raspberry Pi · NFC · 카메라·감열 출력 연동 |
+- **2026 도전! 메가시티리그전** · 본선 진출
+- [2026년 미래여성경제인육성사업](https://linkareer.com/activity/318488) · [창업아이디어 멘토링·IP권리화 프로그램](https://linkareer.com/activity/340091) · **생강으로 우수 참여자 선정**
+- **2026 리디자인 경진대회** · 본선 진출
 
-## Awards
+### 전시 · 2026
 
-- **2026 · 동상** — 로컬솔루션데이(SOCUT 사업단)
-- **2026 · 대상** — 연합동아리 HalfHackton(UMC X IT's TIME X MEDILUX)
-- **2026 · 동상** — 한국실천공학회 교육장비개발대회
-- **2026 · 우수상** — 동양미래EXPO (제44회 졸업작품 전시회)
-- **2026 · 우수상** — 학생참여형 리빙랩 활동 지원 프로그램
-- **2026 · 우수상** — 태일씨앤티 웹사이트 리뉴얼 경진대회
-- **2025 · 동상** — 한국실천공학회 교육장비개발대회
-- **2025 · 동상** — AI로 만드는 우리 대학 이야기 공모전
+- 제57회 한국전자전 **KES 2026** · 동양미래EXPO 제44회 졸업작품전시회
+- 제3회 G밸리 지·산·학 한마당 **G-VALLEY BUSINESS CONNECT 2026**
+- 동양미래대학교 **우수졸업작품전** · 4-Fit MirrorTing
 
-<br />
+</details>
 
-<div align="center">
+<details>
+<summary><strong>사용한 기술과 다른 프로젝트</strong></summary>
 
-**Jiyeon Kim** · AI Developer & Product Planner  
-[GitHub @sdg331](https://github.com/sdg331)
+- **AI · 데이터** 　Python · scikit-learn · Streamlit
+- **웹 · API** 　TypeScript · React · Next.js · FastAPI
+- **저장소 · 하드웨어** 　PostgreSQL · SQLite · Raspberry Pi · NFC
+- **제품 디자인** 　Figma · 사용자 흐름 설계 · 프로토타이핑
 
-</div>
+- [근거노트](https://github.com/sdg331/evidence-note) · 채용 문서에서 질문과 관련된 쪽수와 발췌문을 찾아 원문을 확인하는 검색 데모
+- [ReliefCheck](https://github.com/sdg331/CarpeDM_EswContest) · 통신이 불안정한 대피소에서도 구호물자 지급 이력을 확인할 수 있는 오프라인 단말 프로토타입
+
+</details>
